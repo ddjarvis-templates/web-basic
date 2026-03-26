@@ -1,0 +1,78 @@
+:root {
+  /* =========================================
+     1. COLOR PALETTE (Primitives)
+     Raw colors available for use across the system.
+     ========================================= */
+  
+  /* Brand / Primary Scale */
+  --color-brand-50:  #eef1f8;
+  --color-brand-100: #d1d9ed;
+  --color-brand-200: #a7b7dd;
+  --color-brand-300: #7c94cd;
+  --color-brand-400: #5272bd;
+  --color-brand-500: #3058b2;
+  --color-brand-600: #1e3a8a;
+  --color-brand-700: #1a3472;
+  --color-brand-800: #162d5a;
+  --color-brand-900: #122542;
+
+  /* Neutral / Gray Scale */
+  --color-neutral-50:  #f9fafb;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-300: #d1d5db;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-500: #6b7280;
+  --color-neutral-600: #4b5563;
+  --color-neutral-700: #374151;
+  --color-neutral-800: #1f2937;
+  --color-neutral-900: #111827;
+
+  /* Status Colors */
+  --color-success-base:  #10b981;
+  --color-success-light: #6ee7b7;
+  --color-success-dark:  #047857;
+  
+  --color-warning-base:  #f59e0b;
+  --color-warning-light: #fcd34d;
+  --color-warning-dark:  #b45309;
+  
+  --color-danger-base:   #ef4444;
+  --color-danger-light:  #fca5a5;
+  --color-danger-dark:   #dc2626;
+  
+  --color-info-base:     #0ea5e9;
+  --color-info-light:    #7dd3fc;
+  --color-info-dark:     #0369a1;
+
+  /* =========================================
+     2. SEMANTIC TOKENS (Usage)
+     Maps palette colors to specific UI roles.
+     Change these to theme the app without touching palette.
+     ========================================= */
+
+  /* Backgrounds */
+  --color-bg-default:    var(--color-neutral-50);
+  --color-bg-surface:    #ffffff;
+  --color-bg-elevated:   #fafcff;
+  --color-bg-muted:      var(--color-brand-100);
+
+  /* Text */
+  --color-text-primary:  var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-muted:    var(--color-neutral-400);
+  --color-text-inverted: var(--color-neutral-50);
+
+  /* Brand Actions */
+  --color-primary:       var(--color-brand-600);
+  --color-primary-hover: var(--color-brand-700);
+  --color-primary-light: var(--color-brand-400);
+
+  /* Borders */
+  --color-border-default: var(--color-neutral-400);
+  --color-border-light:   var(--color-neutral-200);
+  --color-border-dark:    var(--color-neutral-700);
+
+  /* Shadows (Color Component) */
+  --color-shadow-base:   rgba(30, 58, 138, 0.1);
+}
